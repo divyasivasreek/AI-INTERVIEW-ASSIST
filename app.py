@@ -13,6 +13,7 @@ client=Groq(api_key=key)
 prompt="Generate 5 interview questions for the role of " + role
 
 if st.button("Generate response"):
+  
  response=client.chat.completions.create(
  model="openai/gpt-oss-120b",
  messages=[
@@ -27,7 +28,6 @@ if st.button("Generate response"):
 temperature=0.7,
 max_tokens=1000 
 )
-
 output=response.choices[0].message.content
 st.write(output)
        
