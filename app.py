@@ -23,8 +23,7 @@ if st.button("Generate response"):
     {
       "role":"user",
       "content":prompt
-    }
-  ],
+    }],
 temperature=0.7,
 max_tokens=1000 
 )
